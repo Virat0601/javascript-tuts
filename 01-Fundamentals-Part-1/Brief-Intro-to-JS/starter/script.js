@@ -1,0 +1,8 @@
+alert("Hellow World"); //alert pop up with the hello world
+console.log("hello World"); //logged on console
+
+let js = "amazing";
+if (js === "amazing") alert("Trueeeee!")
+
+10 + 20 + 30 - 10; // this wilSl not log anywhere(neither on console or on UI)
+console.log(10 + 20 + 30 - 10); // this will get logged on develeoper tools console as we are asking this to
