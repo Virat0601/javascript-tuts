@@ -12,22 +12,33 @@
 
 //Values & Variables
 
-let country = 'India';
-let continent = 'Asia';
-let population = "1.4 Billion"
+// let country = 'India';
+// let continent = 'Asia';
+// let population = "1.4 Billion"
 
-console.log(country);
-console.log(continent);
-console.log(population);
+// console.log(country);
+// console.log(continent);
+// console.log(population);
 
-let isIsland = false;
+
+// Datatypes
+// let isIsland = false;
 let language;
 
-console.log(typeof country);
-console.log(typeof continent);
-console.log(typeof population);
-console.log(typeof isIsland);
-console.log(typeof language);
+// console.log(typeof country);
+// console.log(typeof continent);
+// console.log(typeof population);
+// console.log(typeof isIsland);
+// console.log(typeof language);
 
+//Types of Varibale Declarn
+
+language = 'hindi';
+
+const country = 'India';
+const continent = 'Asia';
+const population = "1.4 Billion";
+
+// country = 'Luxemborug'; //Incorrect Syntax Error
 
 
