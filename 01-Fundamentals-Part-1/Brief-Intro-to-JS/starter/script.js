@@ -1,8 +1,23 @@
-alert("Hellow World"); //alert pop up with the hello world
-console.log("hello World"); //logged on console
+//Baisc of JS
 
-let js = "amazing";
-if (js === "amazing") alert("Trueeeee!")
+// alert("Hellow World"); //alert pop up with the hello world
+// console.log("hello World"); //logged on console
 
-10 + 20 + 30 - 10; // this wilSl not log anywhere(neither on console or on UI)
-console.log(10 + 20 + 30 - 10); // this will get logged on develeoper tools console as we are asking this to
+// let js = "amazing";
+// if (js === "amazing") alert("Trueeeee!")
+
+// 10 + 20 + 30 - 10; // this wilSl not log anywhere(neither on console or on UI)
+// console.log(10 + 20 + 30 - 10); // this will get logged on develeoper tools console as we are asking this to do this
+
+
+//Values & Variables
+
+let country = 'India';
+let continent = 'Asia';
+let population = "1.4 Billion"
+
+console.log(country);
+console.log(continent);
+console.log(population)
+
+
