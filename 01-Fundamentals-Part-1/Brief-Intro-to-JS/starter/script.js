@@ -35,9 +35,9 @@ let language;
 
 // language = 'hindi';
 
-// const country = 'India';
-// const continent = 'Asia';
-// const population = "1.4 Billion";
+const country = 'India';
+const continent = 'Asia';
+const population = "1.4 Billion";
 
 // country = 'Luxemborug'; //Incorrect Syntax Error
 
@@ -53,18 +53,23 @@ let language;
 // const description = "'India is in Asia, and its 1.2 billion people speak multiple languages";
 
 // Challenge 1
-let heightMark = 1.69;
-let massMark = 78;
-let heightJohn = 1.95;
-let massJohn = 92;
+// let heightMark = 1.69;
+// let massMark = 78;
+// let heightJohn = 1.95;
+// let massJohn = 92;
 
-let BMIMark, BMIJohn;
+// let BMIMark, BMIJohn;
 
-BMIMark = massMark / (heightMark * heightMark);
-BMIJohn = massJohn / (heightJohn * heightJohn);
+// BMIMark = massMark / (heightMark * heightMark);
+// BMIJohn = massJohn / (heightJohn * heightJohn);
 
 
-console.log(BMIMark, BMIJohn);
+// console.log(BMIMark, BMIJohn);
 
-const markHigherBMI = BMIMark > BMIJohn;
-console.log(markHigherBMI);
+// const markHigherBMI = BMIMark > BMIJohn;
+// console.log(markHigherBMI);
+
+//String and Template Literal
+
+const description = `${country} is in ${continent}, and its ${population} people speak multiple languages`
+console.log(description);
