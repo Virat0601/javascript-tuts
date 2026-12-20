@@ -33,12 +33,22 @@ let language;
 
 //Types of Varibale Declarn
 
-language = 'hindi';
+// language = 'hindi';
 
-const country = 'India';
-const continent = 'Asia';
-const population = "1.4 Billion";
+// const country = 'India';
+// const continent = 'Asia';
+// const population = "1.4 Billion";
 
 // country = 'Luxemborug'; //Incorrect Syntax Error
 
+
+//Basic Operators
+
+let population = "140000000000";
+console.log(population / 2);
+console.log(++population);
+popFinland = 6000000;
+console.log(population > popFinland);
+console.log(33000000 > population);
+const description = "'India is in Asia, and its 1.2 billion people speak multiple languages";
 
