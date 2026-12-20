@@ -44,11 +44,27 @@ let language;
 
 //Basic Operators
 
-let population = "140000000000";
-console.log(population / 2);
-console.log(++population);
-popFinland = 6000000;
-console.log(population > popFinland);
-console.log(33000000 > population);
-const description = "'India is in Asia, and its 1.2 billion people speak multiple languages";
+// let population = "140000000000";
+// console.log(population / 2);
+// console.log(++population);
+// popFinland = 6000000;
+// console.log(population > popFinland);
+// console.log(33000000 > population);
+// const description = "'India is in Asia, and its 1.2 billion people speak multiple languages";
 
+// Challenge 1
+let heightMark = 1.69;
+let massMark = 78;
+let heightJohn = 1.95;
+let massJohn = 92;
+
+let BMIMark, BMIJohn;
+
+BMIMark = massMark / (heightMark * heightMark);
+BMIJohn = massJohn / (heightJohn * heightJohn);
+
+
+console.log(BMIMark, BMIJohn);
+
+const markHigherBMI = BMIMark > BMIJohn;
+console.log(markHigherBMI);
